@@ -94,7 +94,7 @@ Perfect example of modern serverless backend development.
 
 *CloudWatchLogsFullAccess
 
-4.Create role → name it: lambda-dynamo-role.
+4.Create role → name it: lambda-to-access-dynamodb.
 
 <img width="1366" height="662" alt="roles" src="https://github.com/user-attachments/assets/129a227e-b572-46b4-8442-ea4236bf6e20" />
 
